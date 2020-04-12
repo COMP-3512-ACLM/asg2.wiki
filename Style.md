@@ -20,6 +20,7 @@ Login page (and signup page)
 Single movie page
 
 ![](https://i.ibb.co/xCrQTFq/about.png)
+
 About page
 
 ![](https://i.ibb.co/DVJKxBC/favourites.png)
